@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lynkr</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div>
+        <div class="sidebar-header">
+          <span class="material-symbols-outlined"> deployed_code </span>
+          <h1>Lynkr</h1>
+        </div>
+        <nav>
+          <a href="#" class="sidebar-link"
+            ><span class="material-symbols-outlined"> dashboard </span
+            ><span>Dashboard</span></a
+          >
+          <a href="#" class="sidebar-link active"
+            ><span class="material-symbols-outlined"> shopping_cart </span
+            ><span>Orders</span></a
+          >
+          <a href="#" class="sidebar-link"
+            ><span class="material-symbols-outlined"> shoppingmode </span
+            ><span>Products</span></a
+          >
+          <a href="#" class="sidebar-link"
+            ><span class="material-symbols-outlined"> group </span
+            ><span>Customers</span></a
+          >
+          <a href="#" class="sidebar-link"
+            ><span class="material-symbols-outlined"> finance </span
+            ><span>Reports</span></a
+          >
+          <a href="#" class="sidebar-link"
+            ><span class="material-symbols-outlined"> settings </span
+            ><span>Settings</span></a
+          >
+        </nav>
+      </div>
+      <div>
+        <div class="upgrade-card">
+          <div class="icon">✨</div>
+          <h3>Upgrade to PRO</h3>
+          <p>Unlock magical insights</p>
+          <button class="btn-upgrade">Get pro now!</button>
+        </div>
+        <a href="#" class="sidebar-link sidebar-logout"
+          ><span class="material-symbols-outlined"> logout </span
+          ><span>Log Out</span></a
+        >
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Header -->
+      <header class="header">
+        <h2>Orders</h2>
+        <div class="search-container header-search">
+          <input type="text" placeholder="Search..." class="search-input" />
+        </div>
+        <div class="header-actions">
+          <button>
+            <span class="material-symbols-outlined"> notifications </span>
+          </button>
+          <img
+            src="https://placehold.co/40x40/E2E8F0/475569?text=A"
+            alt="User Avatar"
+          />
+        </div>
+      </header>
+
+      <!-- Top Controls -->
+      <div class="controls">
+        <div class="controls-buttons">
+          <button class="btn">
+            <span>Week</span
+            ><span class="material-symbols-outlined"> arrow_drop_down </span>
+          </button>
+          <button class="btn">
+            <span class="material-symbols-outlined"> filter_alt </span>
+          </button>
+          <button class="btn btn-primary">
+            <span class="material-symbols-outlined"> download </span
+            ><span>Download report</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Stats Cards -->
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-card-header">
+            <h3>Total orders</h3>
+            <a href="#"
+              ><span class="material-symbols-outlined"> open_in_new </span></a
+            >
+          </div>
+          <p class="number">1,240</p>
+          <p class="change positive">
+            <span class="material-symbols-outlined"> arrow_upward </span>
+            <span>11.4%</span>
+            <span class="from">From last week</span>
+          </p>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card-header">
+            <h3>New orders</h3>
+            <a href="#"
+              ><span class="material-symbols-outlined"> open_in_new </span></a
+            >
+          </div>
+          <p class="number">240</p>
+          <p class="change positive">
+            <span class="material-symbols-outlined"> arrow_upward </span>
+            <span>8%</span>
+            <span class="from">From last week</span>
+          </p>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card-header">
+            <h3>Completed orders</h3>
+            <a href="#"
+              ><span class="material-symbols-outlined"> open_in_new </span></a
+            >
+          </div>
+          <p class="number">960</p>
+          <p class="change positive">
+            <span class="material-symbols-outlined"> arrow_upward </span>
+            <span>36%</span>
+            <span class="from">From last week</span>
+          </p>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card-header">
+            <h3>Canceled orders</h3>
+            <a href="#"
+              ><span class="material-symbols-outlined"> open_in_new </span></a
+            >
+          </div>
+          <p class="number">87</p>
+          <p class="change negative">
+            <span class="material-symbols-outlined"> arrow_downward </span>
+            <span>5%</span>
+            <span class="from">From last week</span>
+          </p>
+        </div>
+      </div>
+
+      <!-- Order List -->
+      <div class="order-list-container">
+        <div class="order-list-header">
+          <h3>Order list ($)</h3>
+          <button class="btn btn-primary">
+            <span class="material-symbols-outlined"> add </span
+            ><span>Add Order</span>
+          </button>
+        </div>
+
+        <div class="table-controls">
+          <div class="tabs">
+            <button class="active">All order (547)</button>
+            <button>Completed</button>
+            <button>Pending</button>
+            <button>Canceled</button>
+          </div>
+          <div class="table-actions">
+            <div class="search-container">
+              <i class="fa-solid fa-search"></i>
+              <input type="text" placeholder="Search" class="search-input" />
+            </div>
+            <button class="btn btn-icon">
+              <span class="material-symbols-outlined"> tune </span>
+            </button>
+            <button class="btn btn-icon">
+              <span class="material-symbols-outlined"> clear_all </span>
+            </button>
+          </div>
+        </div>
+
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Order ID</th>
+                <th>Product</th>
+                <th>Date</th>
+                <th>Price</th>
+                <th>Amount</th>
+                <th>Payment</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="font-medium">#ORD0001</td>
+                <td>
+                  <div class="product-cell">
+                    <img src="./Images/Pumpkin.jpg" alt="Witch Pumpkin" />
+                    <span>Witch Pumpkin</span>
+                  </div>
+                </td>
+                <td>01.10.2025</td>
+                <td>$79.49</td>
+                <td>1</td>
+                <td><span class="payment paid">Paid</span></td>
+                <td><span class="status delivered">Delivered</span></td>
+              </tr>
+              <tr>
+                <td class="font-medium">#ORD0001</td>
+                <td>
+                  <div class="product-cell">
+                    <img src="./Images/Pumpkin.jpg" alt="Pumpkin Buddy" />
+                    <span>Pumpkin Buddy</span>
+                  </div>
+                </td>
+                <td>30.09.2025</td>
+                <td>$128.50</td>
+                <td>4</td>
+                <td><span class="payment unpaid">Unpaid</span></td>
+                <td><span class="status pending">Pending</span></td>
+              </tr>
+              <tr>
+                <td class="font-medium">#ORD0001</td>
+                <td>
+                  <div class="product-cell">
+                    <img src="./Images/Pumpkin.jpg" alt="Jack-o'-Lantern" />
+                    <span>Jack-o'-Lantern</span>
+                  </div>
+                </td>
+                <td>25.09.2025</td>
+                <td>$39.99</td>
+                <td>2</td>
+                <td><span class="payment paid">Paid</span></td>
+                <td><span class="status delivered">Delivered</span></td>
+              </tr>
+              <tr>
+                <td class="font-medium">#ORD0001</td>
+                <td>
+                  <div class="product-cell">
+                    <img src="./Images/Pumpkin.jpg" alt="Witch Hat" />
+                    <span>Witch Hat</span>
+                  </div>
+                </td>
+                <td>25.09.2025</td>
+                <td>$200.00</td>
+                <td>15</td>
+                <td><span class="payment paid">Paid</span></td>
+                <td><span class="status delivered">Delivered</span></td>
+              </tr>
+              <tr>
+                <td class="font-medium">#ORD0001</td>
+                <td>
+                  <div class="product-cell">
+                    <img src="./Images/Pumpkin.jpg" alt="Casper buddy" />
+                    <span>Casper buddy</span>
+                  </div>
+                </td>
+                <td>20.09.2025</td>
+                <td>$128.50</td>
+                <td>2</td>
+                <td><span class="payment unpaid">Unpaid</span></td>
+                <td><span class="status pending">Pending</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Pagination -->
+        <div class="pagination">
+          <div class="pagination-info">
+            Showing <span>1</span> to <span>10</span> of
+            <span>194</span> results
+          </div>
+          <div class="pagination-controls">
+            <div class="pagination-buttons">
+              <button disabled>
+                <i class="fa-solid fa-chevron-left text-xs"></i>
+              </button>
+              <button class="active">1</button>
+              <button>2</button>
+              <button>3</button>
+              <span>...</span>
+              <button>15</button>
+              <button><i class="fa-solid fa-chevron-right text-xs"></i></button>
+            </div>
+            <div class="select-container">
+              <select>
+                <option>8</option>
+                <option selected>10</option>
+                <option>15</option>
+              </select>
+              <i class="fa-solid fa-chevron-down"></i>
+            </div>
+            <span>per page</span>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
